@@ -1,0 +1,143 @@
+
+:root {
+  color-scheme: dark;
+
+  /* Luxury colour system */
+  --bg: #08080D;
+  --bg-2: #0D0B15;
+  --panel: #12101D;
+  --panel-2: #1A1728;
+
+  /* Aurora accents */
+  --primary: #9878FF;
+  --primary-light: #C5B5FF;
+  --cyan: #83DDF0;
+  --violet: #9878FF;
+
+  /* Luxury details */
+  --gold: #D8BC91;
+  --silver: #DCE1F0;
+  --white: #F8F6FF;
+  --muted: #9993AA;
+
+  --border: rgba(211,195,255,0.12);
+  --radius: 20px;
+  --radius-lg: 28px;
+
+  --shadow:
+    0 25px 90px rgba(0,0,0,0.55);
+
+  --blue-glow:
+    0 0 40px rgba(152,120,255,0.22);
+}
+
+html {
+  background: var(--bg);
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  color: var(--white);
+  font-family: 'Inter', sans-serif;
+
+  background:
+    radial-gradient(
+      ellipse at 15% 0%,
+      rgba(117,78,190,0.17),
+      transparent 42%
+    ),
+    radial-gradient(
+      ellipse at 90% 85%,
+      rgba(73,126,160,0.10),
+      transparent 38%
+    ),
+    radial-gradient(
+      ellipse at 50% 50%,
+      rgba(80,55,120,0.07),
+      transparent 65%
+    ),
+    #08080D;
+
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* Aurora glass */
+.glass {
+  background: rgba(22,18,34,0.76);
+  border: 1px solid var(--border);
+  backdrop-filter: blur(28px);
+  -webkit-backdrop-filter: blur(28px);
+  box-shadow: var(--shadow);
+}
+
+/* Champagne gradient */
+.gradient-text {
+  background: linear-gradient(
+    110deg,
+    #FFFFFF,
+    #C5B5FF,
+    #D8BC91
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Luxury button */
+.primary-button {
+  background: linear-gradient(
+    115deg,
+    #7656D9,
+    #A48BFF,
+    #8065D9
+  );
+  color: white;
+  border-radius: 15px;
+  box-shadow:
+    0 8px 30px rgba(152,120,255,0.22);
+}
+
+/* Aurora AI orb */
+.ai-orb {
+  position: relative;
+  border-radius: 50%;
+  background:
+    radial-gradient(
+      circle at 32% 28%,
+      #FFFFFF 0%,
+      #D8C9FF 12%,
+      #9878FF 35%,
+      #493477 65%,
+      #11101D 100%
+    );
+
+  box-shadow:
+    0 0 35px rgba(152,120,255,0.45),
+    0 0 100px rgba(152,120,255,0.18),
+    inset -12px -12px 30px rgba(0,0,0,0.4);
+}
+
+/* Luxury chat surfaces */
+.user-message {
+  background: linear-gradient(
+    135deg,
+    #29213E,
+    #191629
+  );
+  border: 1px solid rgba(197,181,255,0.16);
+  border-radius: 20px 20px 5px 20px;
+}
+
+/* Soft silver borders */
+.premium-panel {
+  background: linear-gradient(
+    145deg,
+    rgba(38,30,57,0.75),
+    rgba(13,11,21,0.96)
+  );
+  border: 1px solid rgba(197,181,255,0.13);
+  border-radius: 28px;
+  box-shadow: var(--shadow);
+}
