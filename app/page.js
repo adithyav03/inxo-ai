@@ -83,12 +83,11 @@ export default function Home() {
             <button className="more-button">···</button>
           </div>
 
-          <div className="chat-body">
-            {messages.length === 0 ? (
-              <div className="welcome">
-                <div className="welcome-orb">
-                  <div className="orb-core" />
-                </div>
+          <div className="welcome-orb">
+  <span className="glass-bubble bubble-one" />
+  <span className="glass-bubble bubble-two" />
+  <span className="glass-bubble bubble-three" />
+</div>
                 <h2>How can I help?</h2>
                 <p>Start a conversation with INXO.</p>
 
